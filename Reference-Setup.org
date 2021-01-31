@@ -1,3 +1,4 @@
+* Data
 | *Main* | *Entry* | *Value* |
 | Physical | Chassis | ReelBox Series II |
 | Physical | Mainboard | Gigabyte J3455N-D3H |
@@ -14,3 +15,7 @@
 | VDR-skin | shady_KISSpb | Fork (1) |
 
 (1) [[https://github.com/pbiering/shady_KISSpb]] (has some extensions which requires skindesigner >= 1.2.10 for displaying in isHD/isUHD/isRadio/isEncrypted in recording list + some other minor extensions
+
+* Electrotechnical adjustments
+
+ReelBox Series II needs a selfmade floating switch module to power-on/reset a standard mainboard. Also the serial RxD/TxD from frontpanel must be connected to the standard mainboard, in case no internal heading is available via SUB-D 9 female plug.
