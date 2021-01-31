@@ -1,3 +1,10 @@
+# Installation
+
+Make sure that following libraries are existing on the system
+- libglcdgraphics.so.2 (glcdgraphics)
+- libglcddrivers.so.2 (glcddrivers)
+For compilation, related devel packages are also required
+
 # Frontpanel reachable via serial
 
 ## Preparation
@@ -37,7 +44,7 @@ If successful, the access to the frontpanel via softlink /dev/frontpanel is work
 ### Display a picture using "reelboxfpctl" binary
 
 ```
-/opt/reel/sbin/reelfpctl -showpnm /opt/reel/share/images/image-128x64-reelboxng-start.pnm
+/opt/reel/sbin/reelfpctl -showpnm /opt/reel/share/images/image-128x64-reelboxng-start.pbm
 ```
 Has to display a picture containing "Start"
 
@@ -67,10 +74,18 @@ Contrast=80
 
 ## Display check "graphlcd"
 
-### Display a picture using graphlcd's "showpic" binary (currently not working - SKIP)
+### Display test pattern on LCD
 
 ```
-/usr/bin/showpic -c /etc/graphlcd.conf -d st7565r-reel  /opt/reel/share/images/image-128x64-reelboxng-shutdown.pnm
+/usr/bin/lcdtestpattern -c/etc/graphlcd.conf -d st7565r-reel
+```
+Has to display test pattern sequence
+
+
+### Display a picture using graphlcd's "showpic" binary
+
+```
+/usr/bin/showpic -c /etc/graphlcd.conf -d st7565r-reel  /opt/reel/share/images/image-128x64-reelboxng-shutdown.pbm
 ```
 
 Has to display a picture containing "Shutdown"
