@@ -1,0 +1,16 @@
+* Reference Setup
+
+| *Main* | *Entry* | *Value* |
+| Physical | Mainboard | Gigabyte J3455N-D3H |
+| OS | Vendor | Fedora |
+| OS | Version | 33 |
+| VDR | Version | >= 2.4.4 |
+| VDR-Plugin | mcli | >= 0.9.7 |
+| VDR-Plugin | extrecmenung | >= 2.0.10 |
+| VDR-Plugin | softhddevice | >= 1.0.11 |
+| VDR-Plugin | skindesigner | >= 1.2.10 |
+| VDR-Plugin | osdteletext | >= 0.9.8 (upcoming) |
+| VDR-Plugin | graphlcd | >= 1.0.3 |
+| VDR-skin | shady_KISSpb | Fork (1) |
+
+(1) [[https://github.com/pbiering/shady_KISSpb]] (has some extensions which requires skindesigner >= 1.2.10 for displaying in isHD/isUHD/isRadio/isEncrypted in recording list + some other minor extensions
