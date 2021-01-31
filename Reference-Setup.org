@@ -1,5 +1,3 @@
-* Reference Setup
-
 | *Main* | *Entry* | *Value* |
 | Physical | Mainboard | Gigabyte J3455N-D3H |
 | OS | Vendor | Fedora |
