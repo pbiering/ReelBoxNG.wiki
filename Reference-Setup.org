@@ -1,5 +1,7 @@
 | *Main* | *Entry* | *Value* |
+| Physical | Chassis | ReelBox Series II |
 | Physical | Mainboard | Gigabyte J3455N-D3H |
+| Physical | NetCeiver | 3x Tuner DVB-C |
 | OS | Vendor | Fedora |
 | OS | Version | 33 |
 | VDR | Version | >= 2.4.4 |
