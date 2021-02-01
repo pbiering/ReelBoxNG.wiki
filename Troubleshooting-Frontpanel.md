@@ -3,6 +3,7 @@
 Make sure that following libraries are existing on the system
 - libglcdgraphics.so.2 (glcdgraphics)
 - libglcddrivers.so.2 (glcddrivers)
+
 For compilation, related devel packages are also required
 
 # Frontpanel reachable via serial
