@@ -1,20 +1,28 @@
 * Data
-| *Main* | *Entry* | *Value* |
-| Physical | Chassis | ReelBox Series II |
-| Physical | Mainboard | Gigabyte J3455N-D3H |
-| Physical | NetCeiver | 3x Tuner DVB-C |
-| OS | Vendor | Fedora |
-| OS | Version | 33 |
-| VDR | Version | >= 2.4.4 |
-| VDR-Plugin | mcli | >= 0.9.7 |
-| VDR-Plugin | extrecmenung | >= 2.0.10 |
-| VDR-Plugin | softhddevice | >= 1.0.11 |
-| VDR-Plugin | skindesigner | >= 1.2.10 |
-| VDR-Plugin | osdteletext | >= 0.9.8 (upcoming) |
-| VDR-Plugin | graphlcd | >= 1.0.3 |
-| VDR-skin | shady_KISSpb | Fork (1) |
+| *Main* | *Entry* | *Value* | *Comment* |
+| Physical | Chassis | ReelBox Series II | |
+| Physical | Mainboard | Gigabyte J3455N-D3H | |
+| Physical | NetCeiver | 3x Tuner DVB-C | |
+| Physical | Remote Control Unit | Reel Slim | |
+| OS | Vendor | Fedora | |
+| OS | Version | 33 | |
+| VDR | Version | >= 2.4.4 | (M) (F) |
+| VDR-Plugin | mcli | >= 0.9.7 | (M) (G) (2) |
+| VDR-Plugin | remote | >= 0.7.0 | (M) (F) |
+| VDR-Plugin | graphlcd | >= 1.0.3 | (M) (F) |
+| VDR-Plugin | softhddevice | >= 1.0.11 | (D) (F) |
+| VDR-Plugin | extrecmenung | >= 2.0.10 | (O) (F) |
+| VDR-Plugin | osdteletext | >= 0.9.8 | (O) (F) |
+| VDR-Plugin | skindesigner | >= 1.2.10 | (O) (F) |
+| VDR-OSD-Skin | shady_KISSpb | (master) | (O) (G) (1) |
 
-(1) [[https://github.com/pbiering/shady_KISSpb]] (has some extensions which requires skindesigner >= 1.2.10 for displaying in isHD/isUHD/isRadio/isEncrypted in recording list + some other minor extensions
+- (1) [[https://github.com/pbiering/shady_KISSpb]] (has some extensions which requires skindesigner >= 1.2.10 for displaying in isHD/isUHD/isRadio/isEncrypted in recording list + some other minor extensions
+- (2) [[https://github.com/vdr-projects/vdr-plugin-mcli]]
+- (M) mandatory
+- (G) from GitHub
+- (D) depending on graphics on mainboard
+- (F) Fedora
+- (O) optional
 
 * Electrotechnical adjustments
 
