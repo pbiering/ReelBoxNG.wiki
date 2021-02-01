@@ -30,9 +30,9 @@ index 17467e36..4e2e9391 100644
 * Run special script to remove 'H' lines from all recording info (TEST THIS FIRST on a sub directory)
 ```
 # dry-run
-find . -follow -type f -name info -o -name summary.vdr -o -name info.txt | while read file; do if grep -q "^H$" "$file"; then echo "NOTICE: remove    'H' in file: $file (DRY-RUN)"; else echo "INFO  : not found 'H' in file: $file"; fi; done
+find . -follow -type f -name info -o -name summary.vdr -o -name info.txt -o -name info | while read file; do if grep -q "^H$" "$file"; then echo "NOTICE: remove    'H' in file: $file (DRY-RUN)"; else echo "INFO  : not found 'H' in file: $file"; fi; done
 
 # real-run
-find . -follow -type f -name info -o -name summary.vdr -o -name info.txt | while read file; do if grep -q "^H$" "$file"; then echo "NOTICE: remove    'H' in file: $file"; perl -pi.orig -e 's/^H\n$//' "$file"; else echo "INFO  : not found 'H' in file: $file"; fi; done
+find . -follow -type f -name info -o -name summary.vdr -o -name info.txt -o -name info | while read file; do if grep -q "^H$" "$file"; then echo "NOTICE: remove    'H' in file: $file"; perl -pi.orig -e 's/^H\n$//' "$file"; else echo "INFO  : not found 'H' in file: $file"; fi; done
 ```
 
