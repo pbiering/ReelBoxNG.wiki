@@ -15,9 +15,11 @@
 | VDR-Plugin | osdteletext | >= 0.9.8 | (O) (F) |
 | VDR-Plugin | skindesigner | >= 1.2.10 | (O) (F) |
 | VDR-OSD-Skin | shady_KISSpb | (master) | (O) (G) (1) |
+| VDR-Timer-Source | tvinfo2merk-ng | (master) | (O) (G) (3) |
 
 - (1) [[https://github.com/pbiering/shady_KISSpb]] (has some extensions which requires skindesigner >= 1.2.10 for displaying in isHD/isUHD/isRadio/isEncrypted in recording list + some other minor extensions
 - (2) [[https://github.com/vdr-projects/vdr-plugin-mcli]]
+- (3) [[https://github.com/pbiering/tvinfomerk2vdr-ng]]
 - (M) mandatory
 - (G) from GitHub
 - (D) depending on graphics on mainboard
