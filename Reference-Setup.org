@@ -11,9 +11,10 @@
 | VDR-Plugin | remote | >= 0.7.0 | (M) (F) |
 | VDR-Plugin | graphlcd | >= 1.0.3 | (M) (F) |
 | VDR-Plugin | softhddevice | >= 1.0.11 | (D) (F) |
-| VDR-Plugin | extrecmenung | >= 2.0.10 | (O) (F) |
+| VDR-Plugin | extrecmenung | >= 2.0.11 | (O) (F) |
 | VDR-Plugin | osdteletext | >= 0.9.8 | (O) (F) |
 | VDR-Plugin | skindesigner | >= 1.2.10 | (O) (F) |
+| VDR-Plugin | mpv | >= 0.3.1 | (O) (F) |
 | VDR-OSD-Skin | shady_KISSpb | (master) | (O) (G) (1) |
 | VDR-Timer-Source | tvinfo2merk-ng | (master) | (O) (G) (3) |
 
