@@ -50,8 +50,8 @@ Enter 'help' for a list of built-in commands.
 * Check interface statistics
 ```
 # ifconfig eth0 
-eth0      Link encap:Ethernet  HWaddr 00:08:54:56:E5:7E  
-          inet6 addr: fe80::208:54ff:fe56:e57e/64 Scope:Link
+eth0      Link encap:Ethernet  HWaddr 00:08:54:**:**:**  
+          inet6 addr: fe80::208:54ff:fe**:****/64 Scope:Link
           UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
           RX packets:215964 errors:0 dropped:0 overruns:0 frame:0
           TX packets:239889 errors:0 dropped:0 overruns:0 carrier:0
