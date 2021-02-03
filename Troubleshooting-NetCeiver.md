@@ -26,6 +26,19 @@ rtt min/avg/max/mdev = 0.871/0.922/0.966/0.039 ms
 ```
 * In case of no response, check network connectivity and status of NetCeiver
 
+* Check interface statistics on ReelBox side (errors/dropped/overrun/frame/carrier have to be 0)
+
+```
+# ifconfig enp4s0
+enp4s0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet6 fe80::****:**ff:fe**:****  prefixlen 64  scopeid 0x20<link>
+        ether **:**:**:**:**:**  txqueuelen 1000  (Ethernet)
+        RX packets 30295935  bytes 25304269326 (23.5 GiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 231968  bytes 42722293 (40.7 MiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+```
+
 ## Logon to NetCeiver
 
 * Retrieve NetCeiver link-local address from ping6 response: here fe80::208:54ff:fe**:****%enp4s0
@@ -47,7 +60,7 @@ Enter 'help' for a list of built-in commands.
 
 ### Troubleshoot inside NetCeiver
 
-* Check interface statistics
+* Check interface statistics (errors/dropped/overrun/frame/carrier have to be 0)
 ```
 # ifconfig eth0 
 eth0      Link encap:Ethernet  HWaddr 00:08:54:**:**:**  
