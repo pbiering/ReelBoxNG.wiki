@@ -2,6 +2,9 @@
 
 _Work-in-progress, see subpages for more_
 
+See also
+* [[https://github.com/pbiering/ReelBoxNG/discussions]]
+
 # External Links
 _No warranty_
 
