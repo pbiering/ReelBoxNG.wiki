@@ -10,8 +10,8 @@ This is work-in-progress
 | eHD | eHD boot image 'linux.bin' | (1) | how-to-rebuild? |
 | eHD | eHD binary 'hdplayer' | (2) | how-to-rebuild? |
 
-(1) pulled from https://bitbucket.org/ua0lnj/reelbox-vanilla-vdr/src/master/: linux.bin.bz2
-(2) copied from original ReelBox AVRII: /usr/share/reel/hdplayer/hdplayer
+- (1) pulled and decompressed from https://bitbucket.org/ua0lnj/reelbox-vanilla-vdr/src/master/linux.bin.bz2
+- (2) copied from original ReelBox AVRII: /usr/share/reel/hdplayer/hdplayer
 
 * Documentation (TODO)
 - how to use reelbox-control.sh
