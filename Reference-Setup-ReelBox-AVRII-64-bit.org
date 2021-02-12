@@ -1,0 +1,18 @@
+This is work-in-progress
+* Status
+| *Main* | *Entry* | *Value* | *Comment* |
+| eHD | Kernel module (5.10.13) | working | |
+| eHD | eHD tool 'hdboot' | working | |
+| eHD | eHD tool 'shmnetd' | working | |
+| eHD | eHD tool 'hdfbctl' | working | |
+| eHD | eHD tool 'hdctrld' | working | |
+| eHD | eHD tool 'hdtsplay' | nothing visible | |
+| eHD | eHD boot image 'linux.bin' | (1) | how-to-rebuild? |
+| eHD | eHD binary 'hdplayer' | (2) | how-to-rebuild? |
+
+(1) pulled from https://bitbucket.org/ua0lnj/reelbox-vanilla-vdr/src/master/: linux.bin.bz2
+(2) copied from original ReelBox AVRII: /usr/share/reel/hdplayer/hdplayer
+
+* Documentation (TODO)
+- how to use reelbox-control.sh
+- setup TFTP server
