@@ -2,6 +2,7 @@ This is work-in-progress
 * Status
 | *Main* | *Entry* | *Value* | *Comment* |
 | eHD | Kernel module (5.10.13) | working | |
+| eHD | akmods support for kernel module | in-progress | |
 | eHD | eHD tool 'hdboot' | working | |
 | eHD | eHD tool 'shmnetd' | working | |
 | eHD | eHD tool 'hdfbctl' | working | |
