@@ -27,6 +27,14 @@
 - (F) Fedora
 - (O) optional
 
+* Physical adjustments
+
+Demount backside use padsaw to create an opening matching standard ITX requirements
+
+* Power Supply adjustments
+
+None as existing power supply can be used further on
+
 * Electrotechnical adjustments
 
 ReelBox Series II needs a selfmade floating switch module to power-on/reset a standard mainboard. Also the serial RxD/TxD from frontpanel must be connected to the standard mainboard, in case no internal heading is available via SUB-D 9 female plug.
