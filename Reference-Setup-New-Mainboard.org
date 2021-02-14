@@ -40,9 +40,9 @@
 
 ** Performance
 
-| *Info* | *Value* | *Comment* |
-| Boot Time | 23 seconds | softhddevice |
-| Boot Time | 31 seconds | ehD |
+| *Info* | *softhddevice* | *eHD* | *Unit* |
+| Boot Time | 23 | 31 | seconds |
+| Load Average | 0.4 | 0.3 | |
 
 * Physical adjustments
 
