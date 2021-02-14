@@ -13,27 +13,31 @@
 | VDR-Plugin | mcli | >= 0.9.7 | (M) (G) (2) |
 | VDR-Plugin | remote | >= 0.7.0 | (M) (F) |
 | VDR-Plugin | graphlcd | >= 1.0.3 | (M) (F) |
-| VDR-Plugin | softhddevice | >= 1.0.11 | (D) (F) |
+| VDR-Plugin | softhddevice | >= 1.0.11 | (D) (F) (R) |
+| VDR-Plugin | reelbox | >= 3.1.0.2021 | (G) (O) (4) |
 | VDR-Plugin | extrecmenung | >= 2.0.11 | (O) (F) |
 | VDR-Plugin | osdteletext | >= 0.9.8 | (O) (F) |
-| VDR-Plugin | skindesigner | >= 1.2.10 | (O) (F) |
+| VDR-Plugin | skindesigner | >= 1.2.10 | (O) (F) (R) |
 | VDR-Plugin | mpv | >= 0.3.1 | (O) (F) |
-| VDR-OSD-Skin | shady_KISSpb | (master) | (O) (G) (1) |
+| VDR-OSD-Skin | shady_KISSpb | (master) | (O) (G) (1) (R) |
 | VDR-Timer-Source | tvinfo2merk-ng | (master) | (O) (G) (3) |
 
 - (1) [[https://github.com/pbiering/shady_KISSpb]] (has some extensions which requires skindesigner >= 1.2.10 for displaying in isHD/isUHD/isRadio/isEncrypted in recording list + some other minor extensions
 - (2) [[https://github.com/vdr-projects/vdr-plugin-mcli]]
 - (3) [[https://github.com/pbiering/tvinfomerk2vdr-ng]]
+- (4) [[https://github.com/pbiering/vdr-plugin-reelbox]]
 - (M) mandatory
 - (G) from GitHub
 - (D) depending on graphics on mainboard
 - (F) Fedora
 - (O) optional
+- (R) CONFLICTS with "reelbox/eHD"
 
 ** Performance
 
 | *Info* | *Value* | *Comment* |
-| Boot Time | 23 seconds | |
+| Boot Time | 23 seconds | softhddevice |
+| Boot Time | 31 seconds | ehD |
 
 * Physical adjustments
 
