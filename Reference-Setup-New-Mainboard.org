@@ -1,7 +1,7 @@
 * Data
 | *Main* | *Entry* | *Value* | *Comment* |
 | Physical | Chassis | ReelBox Series II | |
-| Physical | Mainboard | Gigabyte J3455N-D3H | |
+| Physical | Mainboard | Gigabyte J3455N-D3H | (MB) |
 | Physical | NetCeiver | 3x Tuner DVB-C | |
 | Physical | Remote Control Unit | Reel Slim | |
 | Physical | Disk OS | SSD 60 GB | |
@@ -32,6 +32,11 @@
 - (F) Fedora
 - (O) optional
 - (R) CONFLICTS with "reelbox/eHD"
+- (MB) Requirements/Recommendations
+  - HDMI (optional in case of eHD is used)
+  - 2x NIC (1x for direct connection to Netceiver)
+  - ATX power connector 24 + 4 (supported by AVR power supply)
+  - 2x Serial (1x required for Frontpanel)
 
 ** Performance
 
