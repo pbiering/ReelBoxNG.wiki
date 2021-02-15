@@ -47,6 +47,7 @@
 * Physical adjustments
 
 Demount backside use padsaw to create an opening matching standard ITX requirements
+[[https://github.com/pbiering/ReelBoxNG/blob/main/misc/ReelBoxNG-with-new-MB.jpg]]
 
 * Power Supply adjustments
 
