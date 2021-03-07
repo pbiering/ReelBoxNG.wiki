@@ -37,6 +37,7 @@
   - 2x NIC (1x for direct connection to Netceiver)
   - ATX power connector 24 (12x2) + 4 (2x2) (supported by AVR II  power supply)
   - 2x Serial (1x required for Frontpanel)
+  - URL: https://www.gigabyte.com/de/Motherboard/GA-J3455N-D3H-rev-10
 
 ** Performance
 
