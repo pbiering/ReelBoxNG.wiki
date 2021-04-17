@@ -1,8 +1,8 @@
 # Installation
 
 Make sure that following libraries are existing on the system
-- libglcdgraphics.so.2 (glcdgraphics)
-- libglcddrivers.so.2 (glcddrivers)
+- libglcdgraphics.so.2 (usually provided by Linux distribution in package: glcdgraphics)
+- libglcddrivers.so.2 (usually provided by Linux distribution in package: glcddrivers)
 
 For compilation, related devel packages are also required
 
