@@ -1,10 +1,12 @@
 # Installation
 
 Make sure that following libraries are existing on the system
-- libglcdgraphics.so.2 (usually provided by Linux distribution in package: glcdgraphics)
-- libglcddrivers.so.2 (usually provided by Linux distribution in package: glcddrivers)
+- libglcdgraphics.so.2 (package: glcdgraphics)
+- libglcddrivers.so.2 (package: glcddrivers)
 
 For compilation, related devel packages are also required
+
+If not provided, check here for source code: http://projects.vdr-developer.org/projects/graphlcd
 
 # Frontpanel reachable via serial
 
