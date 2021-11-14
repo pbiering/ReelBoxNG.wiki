@@ -8,7 +8,7 @@
 | Physical | Disk Recording | HDD 5 TB CMR 4096p/512e | |
 | Physical | Disk Archive | HDD 4 TB SMR 4096p/512e | |
 | OS | Vendor | Fedora | |
-| OS | Version | 33 | |
+| OS | Version | 34 | |
 | VDR | Version | >= 2.4.4 | (M) (F) |
 | VDR-Plugin | mcli | >= 0.9.7 | (M) (G) (2) |
 | VDR-Plugin | remote | >= 0.7.0 | (M) (F) |
@@ -52,7 +52,7 @@ Demount backside use padsaw to create an opening matching standard ITX requireme
 
 * Power Supply adjustments
 
-None as existing power supply with 24-pin (12x2) and 4-pin (2x2) connector can be used further on with the new mainboard
+None, existing power supply with 24-pin (12x2) and 4-pin (2x2) connector can be used further on with the new mainboard
 
 * Electrotechnical adjustments
 
