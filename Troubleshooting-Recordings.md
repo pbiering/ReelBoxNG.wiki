@@ -1,4 +1,4 @@
-# Issues with ReelBox recordings and vanialla VDR
+# Issues with ReelBox recordings and vanilla VDR
 
 In case of recordings are overtaken from original ReelBox they will be not proper recognized by vanilla VDR because of additional entries in the summary/index file.
 
