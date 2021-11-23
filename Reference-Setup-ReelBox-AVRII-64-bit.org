@@ -3,7 +3,7 @@ This is work-in-progress
 * Data
 | *Main* | *Entry* | *Value* | *Comment* |
 | Physical | Chassis | ReelBox Series II | |
-| Physical | Mainboard | Kontron KT690/mITX | (MB) |
+| Physical | Mainboard | Kontron KT690/mITX | |
 | Physical | CPU | AMD Turion 64 X2 Mobile Technology TL-60 (Dual-Core) | |
 | Physical | RAM | 2x 1 GB | |
 | Physical | NetCeiver | 3x Tuner DVB-C | |
@@ -17,7 +17,13 @@ This is work-in-progress
 | VDR-Plugin | mcli | >= 0.9.7 | (M) (G) (2) |
 | VDR-Plugin | remote | >= 0.7.0 | (M) (F) |
 | VDR-Plugin | graphlcd | >= 1.0.3 | (M) (F) |
-| VDR-Plugin | reelbox | >= 3.2.0 | (G) (O) (4) |
+| VDR-Plugin | reelbox | >= 3.2.0 | (M) (G) (4) |
+
+- (2) [[https://github.com/vdr-projects/vdr-plugin-mcli]]
+- (4) [[https://github.com/pbiering/vdr-plugin-reelbox]]
+- (M) mandatory
+- (G) from GitHub
+- (F) Fedora
 
 Boot time until visible TV picture/sound appears: approx. 75 sec
 
