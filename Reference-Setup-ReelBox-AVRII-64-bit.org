@@ -1,7 +1,30 @@
 This is work-in-progress
-* Status
+
+* Data
 | *Main* | *Entry* | *Value* | *Comment* |
-| eHD | Kernel module (5.10.13) | working | |
+| Physical | Chassis | ReelBox Series II | |
+| Physical | Mainboard | Kontron KT690/mITX | (MB) |
+| Physical | CPU | AMD Turion 64 X2 Mobile Technology TL-60 (Dual-Core) | |
+| Physical | RAM | 2x 1 GB | |
+| Physical | NetCeiver | 3x Tuner DVB-C | |
+| Physical | Remote Control Unit | Reel Slim | |
+| Physical | Disk OS | SSD 256 GB | |
+| Physical | Disk Recording | HDD (TODO) | |
+| Physical | Disk Archive | HDD (TODO) | |
+| OS | Vendor | Fedora | |
+| OS | Version | 35 | |
+| VDR | Version | >= 2.4.7 | (M) (F) |
+| VDR-Plugin | mcli | >= 0.9.7 | (M) (G) (2) |
+| VDR-Plugin | remote | >= 0.7.0 | (M) (F) |
+| VDR-Plugin | graphlcd | >= 1.0.3 | (M) (F) |
+| VDR-Plugin | reelbox | >= 3.2.0 | (G) (O) (4) |
+
+Boot time until visible TV picture/sound appears: approx. 75 sec
+
+* Status
+
+| *Main* | *Entry* | *Value* | *Comment* |
+| eHD | Kernel module (for >= 5.14.18) | working | |
 | eHD | akmods support for kernel module | working | |
 | eHD | eHD tool 'hdboot' | working | |
 | eHD | eHD tool 'shmnetd' | working | |
