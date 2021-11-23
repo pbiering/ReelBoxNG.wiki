@@ -2,6 +2,8 @@
 | *Main* | *Entry* | *Value* | *Comment* |
 | Physical | Chassis | ReelBox Series II | |
 | Physical | Mainboard | Gigabyte J3455N-D3H | (MB) |
+| Physical | CPU | Intel J3455 | |
+| Physical | RAM | 1x 4 GB | |
 | Physical | NetCeiver | 3x Tuner DVB-C | |
 | Physical | Remote Control Unit | Reel Slim | |
 | Physical | Disk OS | SSD 60 GB | |
@@ -14,7 +16,7 @@
 | VDR-Plugin | remote | >= 0.7.0 | (M) (F) |
 | VDR-Plugin | graphlcd | >= 1.0.3 | (M) (F) |
 | VDR-Plugin | softhddevice | >= 1.0.11 | (D) (F) (R) |
-| VDR-Plugin | reelbox | >= 3.1.0.2021 | (G) (O) (4) |
+| VDR-Plugin | reelbox | >= 3.1.0.2021 | (O) (G) (4) |
 | VDR-Plugin | extrecmenung | >= 2.0.11 | (O) (F) |
 | VDR-Plugin | osdteletext | >= 0.9.8 | (O) (F) |
 | VDR-Plugin | skindesigner | >= 1.2.10 | (O) (F) (R) |
