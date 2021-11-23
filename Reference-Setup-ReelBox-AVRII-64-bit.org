@@ -1,11 +1,13 @@
-This is work-in-progress
+Original ReelBox AVRII with up-to-date operating system
+
+/This is partially still work-in-progress/
 
 * Data
 | *Main* | *Entry* | *Value* | *Comment* |
 | Physical | Chassis | ReelBox Series II | |
 | Physical | Mainboard | Kontron KT690/mITX | |
-| Physical | CPU | AMD Turion 64 X2 Mobile Technology TL-60 (Dual-Core) | |
-| Physical | RAM | 2x 1 GB | |
+| Physical | CPU | AMD Turion 64 X2 Mobile Technology TL-60 (Dual-Core) | (CPU) |
+| Physical | RAM | 2x 1 GB | (RAM) |
 | Physical | NetCeiver | 3x Tuner DVB-C | |
 | Physical | Remote Control Unit | Reel Slim | |
 | Physical | Disk OS | SSD 256 GB | |
@@ -24,6 +26,8 @@ This is work-in-progress
 - (M) mandatory
 - (G) from GitHub
 - (F) Fedora
+- (CPU) also running with orginal AMD Sempron Single-Core
+- (RAM) also running with 2x 512 MB RAM
 
 Boot time until visible TV picture/sound appears: approx. 75 sec
 
