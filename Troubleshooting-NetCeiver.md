@@ -147,3 +147,15 @@ UUID <fe80::208:54ff:fe**:****>:
       NIMCurrent 0
       RotorStatus 0, RotorDiff 0.0
 ```
+
+# Channel Format Change 2.4 -> 2.6
+
+Problem: error message occurs: `ERROR: unknown parameter key 'A'` and also channel is not tuned in.
+
+Root cause: channel format change, 'A' is dropped, 'C' is not required (0 by default)
+
+Mass adjustment:
+
+```
+perl -pi.pre26 -e 's/:A0C0M256:/:M256:/g' /etc/vdr/channels.conf
+```
