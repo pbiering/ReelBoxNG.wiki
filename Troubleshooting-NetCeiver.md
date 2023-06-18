@@ -1,6 +1,8 @@
 # Troubleshooting NetCeiver
 
-moved to: https://github.com/vdr-projects/libnetceiver/wiki/Troubleshooting-NetCeiver
+moved to:
+- https://github.com/vdr-projects/libnetceiver/wiki/Usage-NetCeiver-Tools
+- https://github.com/vdr-projects/libnetceiver/wiki/Troubleshooting-NetCeiver
 
 # Channel Format Change 2.4 -> 2.6
 
