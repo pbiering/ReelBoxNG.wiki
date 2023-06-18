@@ -10,7 +10,7 @@
 | Physical | Disk Recording | HDD 5 TB CMR 4096p/512e | |
 | Physical | Disk Archive | HDD 4 TB SMR 4096p/512e | |
 | OS | Vendor | Fedora | |
-| OS | Version | 38 | |
+| OS | Version | >= 34 | |
 | VDR | Version | >= 2.4.4 | (M) (F) |
 | VDR-Plugin | mcli | >= 0.9.7 | (M) (G) (2) |
 | VDR-Plugin | remote | >= 0.7.0 | (M) (F) |
